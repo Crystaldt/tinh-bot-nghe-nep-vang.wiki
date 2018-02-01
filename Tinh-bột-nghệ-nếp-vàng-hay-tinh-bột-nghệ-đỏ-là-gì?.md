@@ -20,6 +20,6 @@ Vì tinh bột nghệ đỏ cũng chứa chất curcumin giống tinh bột ngh�
 
 Cũng giống như tinh bột nghệ vàng, tinh bột nghệ đỏ cũng được sử dụng để uống hoặc dùng làm mặt nạ dưỡng da.
 
-Xem thêm Tinh bột nghệ sữa tươi mật ong: https://www.facebook.com/permalink.php?story_fbid=2018031208215005&id=2018017144883078
+Xem thêm Tinh bột nghệ pha sắn: https://www.linkedin.com/pulse/tinh-bot-nghe-pha-san-crystal-dt/
 
 Link bài viết: https://github.com/Crystaldt/tinh-bot-nghe-nep-vang/wiki/Tinh-b%E1%BB%99t-ngh%E1%BB%87-n%E1%BA%BFp-v%C3%A0ng-hay-tinh-b%E1%BB%99t-ngh%E1%BB%87-%C4%91%E1%BB%8F-l%C3%A0-g%C3%AC%3F
